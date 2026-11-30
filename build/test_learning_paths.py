@@ -130,7 +130,15 @@ class LearningPaths(unittest.TestCase):
     def test_duplicate_lesson_rejected(self):
         self.bad(lambda p: p["lessonSlugs"].append(p["lessonSlugs"][0]))
     def test_unknown_framework_alias_rejected(self):
-        self.bad(lambda p: p.update(governingTriangle="ACC"))
+        self.bad(lambda p: p.update(governingTriangle="NOT-A-TRIANGLE"))
+    def test_current_funnel_can_govern_a_path(self):
+        self.source["learningPaths"][0]["governingTriangle"] = "ACC"
+        out = lp.compose(self.data, self.source)
+        self.assertEqual(out["paths"][0]["governingTriangle"], "ACC")
+        self.assertEqual(out["framework"]["triangles"]["ACC"],
+                         ["Awareness", "Consideration", "Conversion"])
+    def test_legacy_funnel_is_not_a_current_path_identifier(self):
+        self.bad(lambda p: p.update(governingTriangle="AEC"))
     def test_unknown_private_field_rejected(self):
         self.bad(lambda p: p.update(instructorAnswers="secret"))
     def test_empty_audience_rejected(self):
@@ -167,13 +175,23 @@ class LearningPaths(unittest.TestCase):
     def test_deterministic_output(self):
         self.assertEqual(lp.compose(self.data, self.source), lp.compose(self.data, self.source))
     def test_framework_names_exact(self):
-        self.assertEqual(lp.FRAMEWORK["version"], "2026-08-06")
+        self.assertEqual(lp.FRAMEWORK["version"], "2026-11-06")
         self.assertEqual(lp.FRAMEWORK["acceptanceStatus"], "Accepted by framework owner Dennis Yu.")
-        self.assertEqual(lp.FRAMEWORK["decisionDate"], "2026-08-09")
-        self.assertEqual(lp.FRAMEWORK["acceptingCommit"], "3a82b85071e47a9e4ee336cec854d3e004ff0c5f")
+        self.assertEqual(lp.FRAMEWORK["decisionDate"], "2026-11-06")
+        self.assertEqual(lp.FRAMEWORK["acceptingCommit"], "a2773ca987b559b8429bc640fb763e85ea55383e")
+        self.assertEqual(lp.FRAMEWORK["acceptanceReceipt"],
+                         "https://github.com/dennisyu/local-service-spotlight-skills/pull/146")
+        self.assertEqual(lp.FRAMEWORK["priorAcceptance"], {
+            "version": "2026-08-06",
+            "decisionDate": "2026-08-09",
+            "decisionTimezone": "America/Los_Angeles",
+            "acceptingCommit": "3a82b85071e47a9e4ee336cec854d3e004ff0c5f",
+            "legacyFunnel": {"identifier": "AEC"},
+            "scope": "Lineage only; the November6 ruling supersedes funnel naming, not the other eight triangles.",
+        })
         self.assertEqual(lp.TRIANGLES, {
             "SBP": ["Specialist", "Business", "Partner"],
-            "AEC": ["Audience", "Engagement", "Conversion"],
+            "ACC": ["Awareness", "Consideration", "Conversion"],
             "GCT": ["Goals", "Content", "Targeting"],
             "MAA": ["Metrics", "Analysis", "Action"],
             "DDD": ["Do", "Delegate", "Delete"],
