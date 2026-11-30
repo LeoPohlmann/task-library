@@ -17,6 +17,7 @@ Help a teammate learn a job well enough to show someone else. This guide turns r
 
 ## Inputs
 
+- The [accepted Nine Triangles operating names](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md), including LDT as Learn, Do, Teach. Read its current acceptance block; older topic-hub wording does not override the owner-accepted reference.
 - One canonical task recipe, its current revision and relevant real examples.
 - An authorized practice task with real inputs and safe limits; a capable reviewer and later learner.
 - [Learn, Do, Teach](https://blitzmetrics.com/learn-do-teach/) source and the task’s actual quality checks.
@@ -29,7 +30,7 @@ Help a teammate learn a job well enough to show someone else. This guide turns r
 4. Correct defects and repeat suitable practice until the agreed competence evidence is met. This library’s prior checklist asks for two consecutive clean real runs; keep that as an explicit local training gate, not a universal number claimed by the framework.
 5. Teach: help another learner perform the task from the same maintained guide. Observe that learner’s result against the checks. Writing a lesson or meta article alone does not prove the second person learned the task.
 6. Record each actual execution and the learner’s current stage, including incomplete teaching. The reviewer decides any change of review duty or responsibility; a successful demonstration does not grant new account access.
-7. Use recurring questions to improve the recipe through its existing review process. Write each real run’s meta article; any public example requires separate release authority.
+7. Use recurring questions to improve the recipe through its existing review process. Keep the learner's question, affected step, observed defect and reviewed correction together. The next real learner uses the changed recipe revision, and the reviewer records whether that specific problem recurs. Keep agent rehearsals separate from unassisted novice-human attempts; an edited guide alone does not prove learning or teaching. Write each real run’s meta article; any public example requires separate release authority.
 
 ## Definition of done (QA checklist)
 
@@ -38,6 +39,7 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] Learning questions and actual practice evidence are retained.
 - [ ] The agreed clean-run gate and the next learner’s result are verified or explicitly unfinished.
 - [ ] Training status and responsibility reflect the reviewer’s real decision.
+- [ ] A recipe correction retains the original learning problem and the next learner's checked result, or explicitly leaves that follow-up open.
 
 ## Example(s)
 
@@ -65,13 +67,15 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [Mapped Nine Triangles topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=learn-do-teach-apprentice-model#task-learn-do-teach-apprentice-model)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
 - [How recipes and run records work together](https://localservicespotlight.com/meta-articles/)
 
 ## Review and evidence still needed
+
+The mapped topic hub has a separate article-review hold. Its link is retained for context; correcting this recipe does not clear that hold or certify the hub. The accepted operating reference above governs framework names when older material disagrees.
 
 The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
 

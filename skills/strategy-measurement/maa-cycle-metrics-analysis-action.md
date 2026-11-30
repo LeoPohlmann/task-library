@@ -17,6 +17,7 @@ Turn reports into a clear next step for your team. This guide links each key num
 
 ## Inputs
 
+- The [accepted Nine Triangles operating names](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md), including MAA as Metrics, Analysis, Action. Read its current acceptance block; older topic-hub wording does not override the owner-accepted reference.
 - [Goals, Content, Targeting: the result, proof and people for this work](https://blitzmetrics.com/gct-business-strategy/) and the agreed metrics, period, targets and definitions.
 - [Collect verified weekly measurements](https://local-service-spotlight.github.io/task-library/?task=collect-verified-weekly-measurements#task-collect-verified-weekly-measurements) outputs and the prior report with action evidence.
 - The current business context, action owners and authorized scope.
@@ -29,7 +30,7 @@ Turn reports into a clear next step for your team. This guide links each key num
 4. Turn each important finding into a concrete next action or a defined evidence check. Name the owner, deadline, expected signal and acceptance condition. Do not invent extra actions merely to fill a report.
 5. Keep actual actions separate from proposals. Execute or send only under current authority, retaining readback or delivery evidence. A report does not itself change an account or brief.
 6. Save one coherent report using [Metrics, Analysis, Action: what happened, why and what to do](https://blitzmetrics.com/maa/). The next agreed cycle starts with this action list and checks what happened; retain changed targets or definitions instead of comparing unlike numbers.
-7. Capture a reusable lesson and propose a recipe improvement when evidence supports it. Internal checks and edits stay under the same execution identity.
+7. Capture a reusable lesson and propose a recipe improvement when evidence supports it. Name the affected step, observed problem, proposed correction and check that would catch it. After review, the next authorized real cycle records the changed recipe revision and checks the expected signal against its baseline. An edit alone does not establish improvement. Internal checks and edits stay under the same execution identity.
 
 ## Definition of done (QA checklist)
 
@@ -38,6 +39,7 @@ Quality assurance (QA) means checking the result against its agreed requirements
 - [ ] The metrics are sourced and comparable; missing data is explicit.
 - [ ] Analysis explains evidence and labels unknown causes.
 - [ ] Important findings lead to named, bounded actions whose state can be checked next cycle.
+- [ ] A proposed recipe fix names its next real-use check; that outcome stays unknown until the revised steps are used and checked.
 
 ## Example(s)
 
@@ -65,13 +67,15 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [Mapped Nine Triangles topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=maa-cycle-metrics-analysis-action#task-maa-cycle-metrics-analysis-action)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
 - [How recipes and run records work together](https://localservicespotlight.com/meta-articles/)
 
 ## Review and evidence still needed
+
+The mapped topic hub has a separate article-review hold. Its link is retained for context; correcting this recipe does not clear that hold or certify the hub. The accepted operating reference above governs framework names when older material disagrees.
 
 The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
 
