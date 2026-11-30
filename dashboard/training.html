@@ -18,7 +18,31 @@
   <main id="main" class="wrap">
     <section class="hero" aria-labelledby="page-title">
       <div><p class="eyebrow">Public lessons. Practical sessions.</p><h1 id="page-title">Learn one job.<br>Teach it with proof.</h1><p class="intro">For people teaching a team or trying a new skill. Pick a path, plan a short session, and check what the learner can do.</p></div>
-      <figure class="learning-map"><figcaption>Learn → Do → Teach · one maintained source</figcaption><div class="source-node"><span aria-hidden="true">↗</span><div><strong>The public task guide</strong><small>Always read the maintained source</small></div></div><ol><li><span>01</span><strong>Learn</strong><small>Read the guide</small></li><li><span>02</span><strong>Do</strong><small>Try and check the task</small></li><li><span>03</span><strong>Teach</strong><small>Help another learner succeed</small></li></ol></figure>
+      <figure class="learning-map">
+        <figcaption>Learn → Do → Teach · one maintained source</figcaption>
+        <svg viewBox="0 0 360 270" role="img" aria-labelledby="learning-map-title learning-map-description">
+          <title id="learning-map-title">Learn, do and teach from one maintained task guide</title>
+          <desc id="learning-map-description">Read the guide, try and check the task, then help another learner succeed. Save the proof and use it to improve that same guide.</desc>
+          <defs><marker id="learning-map-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 7 3.5 0 7Z" fill="var(--teal)"/></marker></defs>
+          <g fill="none" stroke="var(--teal)" stroke-width="1.5" marker-end="url(#learning-map-arrow)">
+            <path d="M50 76V111"/>
+            <path d="M101 174H113"/>
+            <path d="M219 174H231"/>
+            <path d="M336 174H354V38H338"/>
+          </g>
+          <rect width="336" height="76" rx="12" fill="var(--navy)"/>
+          <g fill="var(--cream)"><text x="16" y="30" font-size="20" font-weight="700">The public task guide</text><text x="16" y="54" font-size="14">Always read the maintained source</text></g>
+          <g fill="var(--teal-light)"><rect y="116" width="100" height="116" rx="10"/><rect x="118" y="116" width="100" height="116" rx="10"/><rect x="236" y="116" width="100" height="116" rx="10"/></g>
+          <g fill="var(--teal)" font-size="11" font-weight="700"><text x="12" y="139">01</text><text x="130" y="139">02</text><text x="248" y="139">03</text></g>
+          <g fill="var(--navy)" font-size="17" font-weight="700"><text x="12" y="164">Learn</text><text x="130" y="164">Do</text><text x="248" y="164">Teach</text></g>
+          <g fill="var(--muted)" font-size="13">
+            <text x="12" y="186"><tspan x="12">Read the</tspan><tspan x="12" dy="16">guide</tspan></text>
+            <text x="130" y="186"><tspan x="130">Try and check</tspan><tspan x="130" dy="16">the task</tspan></text>
+            <text x="248" y="186"><tspan x="248">Help another</tspan><tspan x="248" dy="16">learner</tspan><tspan x="248" dy="16">succeed</tspan></text>
+            <text x="168" y="258" text-anchor="middle">Save proof; improve the same guide.</text>
+          </g>
+        </svg>
+      </figure>
     </section>
     <aside class="access-note"><strong>A public starting point, not a complete course.</strong> These paths organize public lessons. Paid courses, protected lessons, and instructor material stay at their own sources; this page does not unlock them or certify training.</aside>
     <section class="chooser" aria-labelledby="chooser-title"><div class="section-heading"><div><p class="eyebrow">Start with an outcome</p><h2 id="chooser-title">Choose a teaching path</h2></div><p id="library-stamp" class="muted"></p></div><p id="route-message" role="status" hidden></p><p id="load-state" role="status">Loading public teaching paths…</p><div id="path-choices" class="path-choices"></div></section>

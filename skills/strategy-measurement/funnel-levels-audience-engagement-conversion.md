@@ -7,7 +7,7 @@ definitive_article: /9-triangles-framework-scalable-home-service-businesses/
 status: complete
 ---
 
-# Funnel levels (Audience, Engagement, Conversion)
+# Funnel levels (Awareness, Consideration, Conversion)
 
 Judge each piece of marketing by the job it should do. This guide helps your team see where people move from first notice to a sale. Start with your live pages and ads, then name the main job of each.
 
@@ -17,13 +17,14 @@ Judge each piece of marketing by the job it should do. This guide helps your tea
 
 ## Inputs
 
+- The [accepted Nine Triangles operating names](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md). Read its acceptance block before using older training: the November 6, 2026 owner ruling names the current funnel **ACC: Awareness, Consideration, Conversion**. AEC is a disclosed legacy name, not an equivalent current label.
 - Current assets and campaigns, their goals, audiences and destinations.
 - [Goals, Content, Targeting: the result, proof and people for this work](https://blitzmetrics.com/gct-business-strategy/) brief and source-backed metrics for the same period.
 - The current customer path, including how inquiries are handled.
 
 ## Steps
 
-1. Use three practical levels: audience/awareness means reaching relevant people; engagement/consideration means they watch, read or interact; conversion means the agreed action such as a qualified inquiry, booking or sale. The [funnel discussion](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/) uses these equivalent teaching labels.
+1. Use the current three levels: **Awareness** means relevant people encounter the offer or useful material; **Consideration** means they evaluate whether it fits their need; **Conversion** means the agreed action, such as a qualified inquiry, booking or sale. Older [funnel discussion](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/) uses AEC wording. Preserve that history as legacy; use the accepted operating reference for current names. A view, click or comment is an observed interaction, not proof of one person's intent or consideration.
 2. Inventory each in-scope active item and assign its primary job from its purpose and destination. Record a secondary role where real; do not pretend every asset or person has only one role.
 3. Choose a primary metric and balancing metric for each job. Examples are relevant reach with cost per thousand impressions; useful views with watch time; or qualified leads with cost per lead. Define the denominator and source.
 4. Map the next action a person can actually take. Check a working destination or follow-up, not just a drawn arrow. People can enter at different stages; the diagram is a planning aid, not proof of a fixed individual journey.
@@ -35,6 +36,7 @@ Judge each piece of marketing by the job it should do. This guide helps your tea
 Quality assurance (QA) means checking the result against its agreed requirements; see the [Article Guidelines](https://localservicespotlight.com/article-guidelines/).
 
 - [ ] Every in-scope asset has a supported primary job and relevant metric.
+- [ ] Current stages use ACC; any AEC wording is labeled historical rather than treated as interchangeable current terminology.
 - [ ] The map shows real destinations or explicit gaps; audience-level assumptions are not individual tracking claims.
 - [ ] Stage baselines and proposed repairs have sources and owners.
 
@@ -64,13 +66,15 @@ Reuse the same execution ID for internal reviews, meta writing, revisions and re
 
 ## Definitive article & links
 
-- [Maintained source guide](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+- [Mapped Nine Triangles topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
 - [This task in the Task Library](https://local-service-spotlight.github.io/task-library/?task=funnel-levels-audience-engagement-conversion#task-funnel-levels-audience-engagement-conversion)
 - [Article Guidelines](https://localservicespotlight.com/article-guidelines/)
 - [Definitive article and task recipe standard](https://blitzmetrics.com/definitive-article-guide/)
 - [How recipes and run records work together](https://localservicespotlight.com/meta-articles/)
 
 ## Review and evidence still needed
+
+The mapped topic hub has a separate article-review hold. Its link is retained for context; correcting this recipe does not clear that hold or certify the hub. The accepted operating reference above governs framework names when older material disagrees.
 
 The inherited contributor status is `complete`. It is preserved, not promoted by this rewrite. That label alone does not verify document readiness, account access, an actual execution or a client outcome.
 

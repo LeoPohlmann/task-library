@@ -12,7 +12,7 @@ import teaching_materials
 
 TRIANGLES = {
     "SBP": ["Specialist", "Business", "Partner"],
-    "AEC": ["Audience", "Engagement", "Conversion"],
+    "ACC": ["Awareness", "Consideration", "Conversion"],
     "GCT": ["Goals", "Content", "Targeting"],
     "MAA": ["Metrics", "Analysis", "Action"],
     "DDD": ["Do", "Delegate", "Delete"],
@@ -22,13 +22,24 @@ TRIANGLES = {
     "MOF": ["Marketing", "Operations", "Finance"],
 }
 FRAMEWORK = {
-    "version": "2026-08-06",
+    "version": "2026-11-06",
     "acceptanceStatus": "Accepted by framework owner Dennis Yu.",
-    "decisionDate": "2026-08-09",
+    "decisionDate": "2026-11-06",
     "decisionTimezone": "America/Los_Angeles",
-    "acceptingCommit": "3a82b85071e47a9e4ee336cec854d3e004ff0c5f",
+    # PR146 lands the reviewed reference carrying the November6 owner ruling;
+    # this is the source acceptance commit, not the date of that earlier ruling.
+    "acceptingCommit": "a2773ca987b559b8429bc640fb763e85ea55383e",
+    "acceptanceReceipt": "https://github.com/dennisyu/local-service-spotlight-skills/pull/146",
     "sourceReference": "nine-triangles/references/canonical-framework.md",
     "triangles": TRIANGLES,
+    "priorAcceptance": {
+        "version": "2026-08-06",
+        "decisionDate": "2026-08-09",
+        "decisionTimezone": "America/Los_Angeles",
+        "acceptingCommit": "3a82b85071e47a9e4ee336cec854d3e004ff0c5f",
+        "legacyFunnel": {"identifier": "AEC"},
+        "scope": "Lineage only; the November6 ruling supersedes funnel naming, not the other eight triangles.",
+    },
 }
 PATH_FIELDS = {"id", "title", "audience", "goal", "governingTriangle",
                "prerequisites", "boundary", "lessonSlugs", "exercise", "sessionMinutes"}

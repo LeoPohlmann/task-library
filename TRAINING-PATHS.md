@@ -54,16 +54,28 @@ a planning estimate, not a site-build completion time.
 
 ## Nine Triangles application
 
-The exact labels use accepted operational version **2026-08-06**, as documented
-in the maintained `nine-triangles/references/canonical-framework.md` skill.
-Acceptance status: **Accepted by framework owner Dennis Yu.** Decision date:
-**2026-08-09** (`America/Los_Angeles`), accepting commit
-`3a82b85071e47a9e4ee336cec854d3e004ff0c5f`. This acceptance is for the operational
-framework, not a separate approval of these suggested teaching paths.
-The public explanation is
-https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/.
+The exact labels use accepted operational version **2026-11-06** from the
+[maintained Nine Triangles reference](https://github.com/dennisyu/local-service-spotlight-skills/blob/main/skills/nine-triangles/references/canonical-framework.md).
+Acceptance status: **Accepted by framework owner Dennis Yu.** The owner ruled
+on **2026-11-06** (`America/Los_Angeles`) that the current funnel is **ACC:
+Awareness, Consideration, Conversion**. The reviewed reference landed through
+[PR146](https://github.com/dennisyu/local-service-spotlight-skills/pull/146) at
+`a2773ca987b559b8429bc640fb763e85ea55383e`. That source acceptance commit is
+distinct from the date of the owner ruling. The earlier version **2026-08-06**,
+decision **2026-08-09**, and accepting commit
+`3a82b85071e47a9e4ee336cec854d3e004ff0c5f` remain as lineage in the generated
+framework metadata. Only funnel naming is superseded; the other eight triangles
+are unchanged. This acceptance is for the operational framework, not a separate
+approval of these suggested teaching paths.
+
+The [older mapped topic hub](https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/)
+and its article-review holds remain separate. A dated hold reason citing the
+August reference or AEC is historical evidence, not a current naming instruction.
+This metadata correction neither rewrites that evidence nor clears a hold; the
+actual article still needs its own exact-revision review.
 
 - **GCT — Goals, Content, Targeting:** each path names the result, source and audience.
+- **ACC — Awareness, Consideration, Conversion:** current funnel names; interaction counts alone do not prove a person's stage or intent.
 - **CCS — Content, Checklist, Software:** maintain the lesson and check before automation.
 - **LDT — Learn, Do, Teach:** viewing a lesson is not proof of doing or teaching it.
 - **MAA — Metrics, Analysis, Action:** use observed results to improve the owning source.
@@ -72,8 +84,9 @@ https://blitzmetrics.com/9-triangles-framework-scalable-home-service-businesses/
 
 Each path chooses one governing triangle. This is a teaching application of the
 accepted framework, not a new reconstruction or a demand to force all nine
-triangles onto every lesson. SBP, AEC and DDD remain available in the versioned
-reference without invented path mappings.
+triangles onto every lesson. SBP, ACC and DDD remain available in the versioned
+reference without invented path mappings. AEC is retained only when explaining
+the pre-change source; it cannot govern a new current-version path.
 
 ## Public and protected material
 
